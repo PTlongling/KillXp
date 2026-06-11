@@ -1,0 +1,21 @@
+name: killxp
+author: andan
+main: com.hyt.andan.KillXp.KillXp
+version: 2.1
+depend:
+  - BedwarsRel
+  - BedwarsXP
+
+commands:
+  killxpreload:
+    description: 重载 KillXp 配置文件
+    usage: /killxpreload
+    permission: killxp.reload
+  kp:
+    description: 开启/关闭击杀经验 Title 提示
+    usage: /kp
+
+permissions:
+  killxp.reload:
+    description: 允许重载 KillXp 配置
+    default: op
